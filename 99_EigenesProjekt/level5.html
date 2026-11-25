@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geometry Dash – Level 5</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<!-- data-level sagt dem Script, welches Level das ist -->
+<body data-level="5">
+
+    <!-- Hintergrund mit Raster (bewegt sich langsamer = Tiefe) -->
+    <div id="hintergrund"></div>
+
+    <!-- Fortschrittsbalken oben -->
+    <div id="lade-anzeige">
+        <div id="lade-container">
+            <div id="ladebalken"></div>
+        </div>
+        <span id="prozent">0%</span>
+    </div>
+
+    <!-- Die Welt: hier kommen alle Blöcke, Stacheln und der Spieler rein (siehe script.js) -->
+    <div id="welt">
+        <div id="player"></div>
+    </div>
+
+    <!-- Boden -->
+    <div id="boden"></div>
+
+    <!-- Meldung am Ende -->
+    <div id="meldung"></div>
+
+    <div id="hilfe">Leertaste / Klick = springen &nbsp;·&nbsp; gedrückt halten = immer wieder springen &nbsp;·&nbsp; M = Ton an/aus &nbsp;·&nbsp; Esc = zurück</div>
+
+    <script src="levels/info.js"></script>
+    <script src="levels/level5.js"></script>
+    <script src="sound.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
