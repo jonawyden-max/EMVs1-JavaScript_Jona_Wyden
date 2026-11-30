@@ -317,7 +317,7 @@ body {
 
     opacity: 0;
     transform: scale(0.5);
-    transition: 0.4s;
+    transition: opacity 0.4s, transform 0.4s;
 }
 
 #meldung.zeigen {
@@ -340,5 +340,18 @@ body {
 @media (max-height: 500px), (max-width: 700px) {
     #hilfe {
         display: none;
+    }
+}
+
+/* kleinere, blinkende Meldung (z. B. "Drücke die Leertaste zum Starten") */
+#meldung.klein {
+    top: 58%;
+    font-size: clamp(20px, 4vw, 44px);
+    animation: blinken 1s ease-in-out infinite alternate;
+}
+
+@keyframes blinken {
+    to {
+        opacity: 0.4;
     }
 }

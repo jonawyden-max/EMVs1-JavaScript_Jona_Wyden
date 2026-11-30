@@ -10,4 +10,6 @@ const LEVEL_INFOS = [
     { name: "Ring Rausch",   schwierigkeit: "Schwer",      farbe: 280, tempo: 1.0  },
     { name: "Nachtflug",     schwierigkeit: "Sehr schwer", farbe: 235, tempo: 1.15 },
     { name: "Endgegner",     schwierigkeit: "Extrem",      farbe: 0,   tempo: 1.25 },
+    // wartenAufStart: das Level beginnt erst, wenn man springt (Geheimnis: einfach gedrückt halten!)
+    { name: "Unmöglich?",    schwierigkeit: "Unmöglich",   farbe: 300, tempo: 1.1, wartenAufStart: true },
 ];

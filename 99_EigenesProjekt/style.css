@@ -239,6 +239,7 @@ h2 {
 .stufe4 { background: #e67e22; }
 .stufe5 { background: #e74c3c; }
 .stufe6 { background: #8e1cc4; }
+.stufe7 { background: linear-gradient(90deg, #111, #c4001d); border: 1px solid #ff5a6e; }
 
 /* Fortschrittsbalken in der Karte mit Prozent in der Mitte */
 .karte-balken {

@@ -24,6 +24,7 @@ const Ton = (() => {
         { bpm: 150, grund: 54, stampf: true,  akkorde: [[0, 3, 7], [5, 8, 12], [8, 12, 15], [7, 11, 14]] },
         { bpm: 160, grund: 52, stampf: true,  akkorde: [[0, 3, 7], [8, 12, 15], [10, 14, 17], [0, 3, 7]] },
         { bpm: 172, grund: 48, stampf: true,  akkorde: [[0, 3, 7], [8, 12, 15], [5, 8, 12], [7, 11, 14]] },
+        { bpm: 180, grund: 50, stampf: true,  akkorde: [[0, 3, 7], [1, 5, 8], [0, 3, 7], [6, 10, 13]] },
     ];
 
     function hz(midi) {

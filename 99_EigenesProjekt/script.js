@@ -250,6 +250,10 @@ function starteSpiel() {
     const versuchText = document.createElement("div");
     versuchText.className = "versuch-text";
     versuchText.innerHTML = "<small>Level " + nummer + " – " + info.name + "</small><br>Versuch " + versuch;
+    // kleiner Tipp, wenn man beim "unmöglichen" Level schon oft gestorben ist
+    if (info.wartenAufStart && versuch > 5) {
+        versuchText.innerHTML += "<br><small>Tipp: Vielleicht einfach nie loslassen ...</small>";
+    }
     versuchText.style.left = 5 * T + "px";
     versuchText.style.bottom = 4 * T + "px";
     welt.appendChild(versuchText);
@@ -274,8 +278,15 @@ function starteSpiel() {
     groesseAnpassen();
     window.addEventListener("resize", groesseAnpassen);
 
-    // Musik vom Level starten
-    Ton.starteMusik(nummer);
+    // Musik vom Level starten.
+    // Bei Levels mit "wartenAufStart" steht der Würfel still, bis man das erste Mal drückt.
+    let gestartet = !info.wartenAufStart;
+    if (gestartet) {
+        Ton.starteMusik(nummer);
+    } else {
+        meldung.textContent = "Drücke die Leertaste zum Starten";
+        meldung.classList.add("zeigen", "klein");
+    }
 
     // ---------- Steuerung ----------
     document.addEventListener("keydown", (e) => {
@@ -302,6 +313,19 @@ function starteSpiel() {
 
     // ---------- Hauptschleife ----------
     function schleife(jetzt) {
+        // Warten, bis der Spieler das erste Mal drückt
+        if (!gestartet) {
+            letzteZeit = jetzt;
+            zeichnen();
+            if (gedrueckt) {
+                gestartet = true;
+                meldung.classList.remove("zeigen", "klein");
+                Ton.starteMusik(nummer);
+            }
+            requestAnimationFrame(schleife);
+            return;
+        }
+
         // Physik in festen kleinen Schritten rechnen -> immer gleich, egal wie schnell der PC ist
         rest += Math.min((jetzt - letzteZeit) / 1000, 0.1);
         letzteZeit = jetzt;
