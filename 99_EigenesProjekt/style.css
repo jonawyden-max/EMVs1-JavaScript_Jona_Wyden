@@ -1,0 +1,31 @@
+button{
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium';
+    border-radius: 5px;
+    background-color: rgb(38, 197, 38);
+    padding: 20px;
+    box-shadow: 0 5px 20px #00ff37;
+    border-color: rgb(236, 255, 205);
+    width: 300px;
+}
+button:hover{
+    transform: translateY(-8px);
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+    gap: 5px;
+    background-color: rgb(59, 115, 189);
+}
+h1{
+    color: rgb(199, 117, 41);
+    font-size: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    /*color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;        Glow effeckt*/
+}
