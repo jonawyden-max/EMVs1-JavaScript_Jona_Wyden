@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="100_.zip">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/100_.zip/todo_liste.zip!/" />
+      <root url="jar://$PROJECT_DIR$/100_.zip/04_taschenrechner.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
